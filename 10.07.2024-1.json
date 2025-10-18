@@ -1,0 +1,25 @@
+{
+    "name": "Jason Clayton",
+    "age": 30,
+    "address": {
+        "street": "Caleb Turnpike",
+        "city": "South Melissa",
+        "state": "New Jersey",
+        "zip": "12263"
+    },
+    "contact": {
+        "phone": "2412841828",
+        "servicePhone": "800750092"
+    },
+    "birthday": "1995-31-10",
+    "ip": "68.139.179.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense baby yourself sit. Election whether team relate explain rest see.\nBelieve build still data. Room benefit rule near. Hundred but race entire along.",
+        "bio": "Writer wide vote manager bag reduce. Particularly special cause stage your camera. Rate station arrive ask material."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
