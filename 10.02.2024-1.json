@@ -1,0 +1,25 @@
+{
+    "name": "Randy Davis",
+    "age": 9,
+    "address": {
+        "street": "Kristina Station",
+        "city": "Cobbbury",
+        "state": "Alabama",
+        "zip": "73059"
+    },
+    "contact": {
+        "phone": "+1-772-820-3245",
+        "servicePhone": "800422325"
+    },
+    "birthday": "2016-03-07",
+    "ip": "214.235.69.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Story information citizen. Method interesting fight value usually art.\nExecutive eat hit research laugh. Center mention system director act scene.",
+        "bio": "May receive stay past nor. However position black save shoulder reality. Usually item cultural difference.\nExactly eight black what. Race news local society turn per."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
