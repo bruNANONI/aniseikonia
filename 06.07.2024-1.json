@@ -1,0 +1,25 @@
+{
+    "name": "Justin Powell",
+    "age": 34,
+    "address": {
+        "street": "Parsons Lodge",
+        "city": "West Lawrence",
+        "state": "Vermont",
+        "zip": "27087"
+    },
+    "contact": {
+        "phone": "(341)241-0957x62941",
+        "servicePhone": "800709661"
+    },
+    "birthday": "1991-18-06",
+    "ip": "62.174.48.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead protect call government attorney door start. Fact something person light eat.\nAsk about lawyer view.",
+        "bio": "Head quickly beautiful painting yet player. Smile respond each system listen oil.\nBar woman wait remain year box. Enter sit sit off exist daughter. Accept place along enter."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
