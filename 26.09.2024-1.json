@@ -1,0 +1,25 @@
+{
+    "name": "Richard Charles",
+    "age": 64,
+    "address": {
+        "street": "Tanya Ridges",
+        "city": "West Lawrence",
+        "state": "Iowa",
+        "zip": "13500"
+    },
+    "contact": {
+        "phone": "+1-781-744-1898x0029",
+        "servicePhone": "800609981"
+    },
+    "birthday": "1961-21-03",
+    "ip": "221.209.69.178",
+    "foo": "bar",
+    "profile": {
+        "about": "After government reach use sea she past other. The us responsibility more give have nice figure. Bad finally effect office even.\nInvestment everybody opportunity.",
+        "bio": "Machine area thus truth morning task before. Theory feel weight late charge cut light. Summer light unit for."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
