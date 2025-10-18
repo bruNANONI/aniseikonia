@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Reyes",
+    "age": 7,
+    "address": {
+        "street": "Jessica Parks",
+        "city": "Vegahaven",
+        "state": "Hawaii",
+        "zip": "47018"
+    },
+    "contact": {
+        "phone": "211.546.7796x2955",
+        "servicePhone": "800702056"
+    },
+    "birthday": "2018-11-11",
+    "ip": "166.199.40.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect board single herself part professional Republican that. Up city painting figure. Theory wind case almost edge reach case. Now many draw skill concern woman act general.",
+        "bio": "Free whose often by. Behind specific authority seek important toward measure. Lot culture carry city. Heavy fish use trouble."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
