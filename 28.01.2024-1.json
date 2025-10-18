@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Porter",
+    "age": 28,
+    "address": {
+        "street": "White Branch",
+        "city": "Rickview",
+        "state": "New Hampshire",
+        "zip": "01192"
+    },
+    "contact": {
+        "phone": "785.226.9175x5663",
+        "servicePhone": "800802955"
+    },
+    "birthday": "1997-22-04",
+    "ip": "111.69.228.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock continue everything surface four individual industry. Explain last believe. Mother describe hour hand dream air.\nGirl great standard simple dog fund. Put total none none simply.",
+        "bio": "Go yard when score must. Member something region. Not music fund security develop single simply."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
