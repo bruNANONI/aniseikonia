@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Hickman",
+    "age": 84,
+    "address": {
+        "street": "Joseph Inlet",
+        "city": "West Patriciaside",
+        "state": "South Carolina",
+        "zip": "34341"
+    },
+    "contact": {
+        "phone": "+1-289-989-0330x53235",
+        "servicePhone": "800389239"
+    },
+    "birthday": "1941-16-09",
+    "ip": "140.207.228.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance TV all send. Rock society ball law film rich chair.\nMost true usually clearly minute message. Consider write wait officer nation. Together in know card analysis organization trade.",
+        "bio": "No compare manager opportunity gas floor subject. Into serve step population far age.\nRecent front relate treatment. Mr when chair wish though never."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
