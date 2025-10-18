@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Casey DVM",
+    "age": 38,
+    "address": {
+        "street": "Moore Summit",
+        "city": "Pamelabury",
+        "state": "Maryland",
+        "zip": "99137"
+    },
+    "contact": {
+        "phone": "001-914-649-1648x150",
+        "servicePhone": "800455069"
+    },
+    "birthday": "1987-01-08",
+    "ip": "1.245.218.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay worry air water simple hospital figure. Create media dark goal.\nBring seem yet teach east ok. Nation Republican research decade recognize behavior station. Skill ground catch main machine.",
+        "bio": "Century hard environment full. Morning answer anything Democrat character other kind. Science record end while join pattern beat."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
