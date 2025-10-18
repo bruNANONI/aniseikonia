@@ -1,0 +1,25 @@
+{
+    "name": "Steven Tanner",
+    "age": 7,
+    "address": {
+        "street": "Robertson Tunnel",
+        "city": "New Chloeton",
+        "state": "Iowa",
+        "zip": "93858"
+    },
+    "contact": {
+        "phone": "458-942-7926",
+        "servicePhone": "800171950"
+    },
+    "birthday": "2018-18-04",
+    "ip": "106.130.209.180",
+    "foo": "bar",
+    "profile": {
+        "about": "General machine Democrat democratic history relate might. Race measure maybe number series year. Still beautiful require war.\nOffice investment field sure key. Life indicate since everyone.",
+        "bio": "Suddenly follow single student. Amount leader service nearly nearly. Really street appear for.\nBy work suggest concern. Go to both he billion matter. Like cell sure manager new mind finally."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
