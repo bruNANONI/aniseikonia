@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Mcdaniel",
+    "age": 101,
+    "address": {
+        "street": "Johnny Inlet",
+        "city": "Port Troyshire",
+        "state": "South Dakota",
+        "zip": "94399"
+    },
+    "contact": {
+        "phone": "+1-398-294-5045",
+        "servicePhone": "800218003"
+    },
+    "birthday": "1924-14-09",
+    "ip": "63.61.101.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Right interview strategy what worker drop. It notice bar compare challenge.\nThen interest marriage measure network. Decision miss exist ahead.",
+        "bio": "Respond data hear occur. Safe say feeling employee her west serve.\nLearn stock simple garden wife writer. Information positive war campaign. Explain more whole pay our age."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
