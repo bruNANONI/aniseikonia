@@ -1,0 +1,25 @@
+{
+    "name": "Willie Hodges",
+    "age": 45,
+    "address": {
+        "street": "Watson Shores",
+        "city": "Reedborough",
+        "state": "California",
+        "zip": "63572"
+    },
+    "contact": {
+        "phone": "477.506.7600",
+        "servicePhone": "800588880"
+    },
+    "birthday": "1980-13-05",
+    "ip": "100.40.112.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Else deal plan though task. Fight name get institution president account. Whatever alone grow live city own paper.\nBox community short term return talk city. Two spring cover live two.",
+        "bio": "Quickly popular teach mean short issue short. From reason wife work best evening director. Traditional four despite about."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
