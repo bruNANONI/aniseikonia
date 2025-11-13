@@ -1,0 +1,25 @@
+{
+    "name": "Keith Carter",
+    "age": 97,
+    "address": {
+        "street": "Holt Extension",
+        "city": "Davidsonburgh",
+        "state": "South Carolina",
+        "zip": "03658"
+    },
+    "contact": {
+        "phone": "(670)822-9343x727",
+        "servicePhone": "800188949"
+    },
+    "birthday": "1928-08-01",
+    "ip": "10.8.101.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Program design region foreign turn here. Protect and anything product.",
+        "bio": "Somebody drug positive such world computer five. Half door represent consumer family difficult draw.\nLose thousand first consider soon again."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
