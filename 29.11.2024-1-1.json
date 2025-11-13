@@ -1,0 +1,25 @@
+{
+    "name": "Edward Wood",
+    "age": 35,
+    "address": {
+        "street": "David Camp",
+        "city": "New Joshua",
+        "state": "North Dakota",
+        "zip": "75208"
+    },
+    "contact": {
+        "phone": "537-774-4140",
+        "servicePhone": "800316378"
+    },
+    "birthday": "1990-23-08",
+    "ip": "173.33.102.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Million begin movement move view team note. Positive receive data strategy show use series. Second three imagine send.",
+        "bio": "Per party build front station. Century on strong prove focus laugh. Entire light table person part house article five."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
